@@ -24,17 +24,14 @@ jobs:
           JEKYLL_ENV: production
         run: bundle exec jekyll build
 
-      - name: Install lftp
-        run: sudo apt-get update && sudo apt-get install -y lftp
-
-      - name: Deploy _site to Reclaim Hosting via SFTP
+      - name: Deploy _site via SSH Key (rsync)
         env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
-          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
-          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" sftp://"$FTP_SERVER" -e "
-            set sftp:auto-confirm yes;
-            mirror --reverse --delete --verbose ./_site/ /public_html/;
-            quit
-          "
+          mkdir -p ~/.ssh
+          echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H "$FTP_SERVER" >> ~/.ssh/known_hosts
+          rsync -avz --delete ./_site/ "$FTP_USERNAME"@"$FTP_SERVER":~/public_html/
