@@ -6,4 +6,6 @@ Locations,/locations.html,
 Map,/map.html,
 Timeline,/timeline.html,
 ,/data.html,
-About,/about.html,
+About,,
+About the Project,/about.html,About
+Project Team,/team.html,About
