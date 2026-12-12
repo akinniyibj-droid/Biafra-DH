@@ -7,3 +7,4 @@ subject,true,true
 location,true,false
 gender,true,true
 publisher,true,true
+object_transcript,true,true

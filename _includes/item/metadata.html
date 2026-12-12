@@ -22,4 +22,25 @@
         </dd>
         {% endif %}{% endfor %}
     </dl>
+    {% if page.related %}
+<div class="card mt-4 border-primary">
+  <div class="card-header bg-light fw-bold">
+    Related Letters in This Debate
+  </div>
+  <ul class="list-group list-group-flush">
+    {% assign rel_ids = page.related | split: ";" %}
+    {% for rel_id in rel_ids %}
+      {% assign clean_id = rel_id | strip %}
+      {% assign rel_item = site.data[site.metadata] | where: "objectid", clean_id | first %}
+      {% if rel_item %}
+      <li class="list-group-item">
+        <a href="{{ '/items/' | relative_url }}{{ rel_item.objectid }}.html" class="fw-semibold">{{ rel_item.title }}</a>
+        {% if rel_item.writer_name %}<span class="text-muted"> — {{ rel_item.writer_name }}</span>{% endif %}
+        {% if rel_item.date %}<small class="text-muted"> ({{ rel_item.date }})</small>{% endif %}
+      </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</div>
+{% endif %}
 </div>
