@@ -165,7 +165,7 @@
     {% assign repeatCount = lastLevel | minus: repeatCount %}
 
     {% for i in (1..repeatCount) %}
-        {% if i == repeatCount and include.credits == true %}
+        {% if i == repeatCount and include.credits == false %}
             {% capture jekyll_toc %}{{ jekyll_toc }}<li><a href="#technical">Technical</a>{% endcapture %}
         {% endif %}
         {% capture jekyll_toc %}{{ jekyll_toc }}</li></{{ listModifier }}>{% endcapture %}

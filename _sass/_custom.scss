@@ -35,3 +35,12 @@ body, h1, h2, h3, h4, h5, h6, .card, table, .btn {
   background-color: black; /* Adjust the opacity as needed */
   color: white; /* Change to your desired text color */
 }
+/* Display Subjects and Locations clouds in Title Case */
+#cloud-div-subject a.btn,
+#cloud-div-location a.btn {
+  text-transform: capitalize;
+}
+/* Capitalize Top Subjects and Top Locations buttons on the homepage */
+.card-body a.btn-sm {
+  text-transform: capitalize;
+}

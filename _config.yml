@@ -20,29 +20,12 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 # title of site appears in banner
 title: "ARCHIVING BIAFRA"
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: A Digital Collection of Letters to Editor published in select Biafran Newspapers
+tagline: A Fully Searchable Digital Collection of Letters to Editor published in select Biafran Newspapers
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
 description: |
-  TRIBUTE TO FALLEN HEROEES OF THE BIAFRA WAR  
-    
-  In the deep silence of the tropical bush,
-  Where the Niger whispers through the evening hush,
-  Lie the unmarked, the brave, and the young,
-  Whose stories were stolen, whose songs went unsung.
-  They fought not for glory, nor might,
-  But for the unity, survival, and human rights.
-  
-  To women and children embraced by the ghost of starvation,
-  You are surely our motivation.
-  Though the world turned away in its cold, silent stare,
-  You make the blindest eyes aware.
-  The sun that once rose in the east has not set,
-  It is very much alive, never finished yet.
-
-  Rest well, gallant spirits, in the cradle of peace,
-  Your courage is a flame that fires our ‘unity’!
-
+    <img src="/objects/home-banner.jpg" alt="ARCHIVING BIAFRA">
+    <p>ARCHIVING BIAFRA is a fully searchable digital collection of letters to
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: National Identity; High Cost; Vigilance; Renaming Campaign
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
