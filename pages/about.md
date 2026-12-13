@@ -52,6 +52,35 @@ Biafran officials intentionally destroyed documents on the eve of surrender for 
 
 These letters give us insight into the views of Biafrans on important and seemingly ‘mundane issues’ going on in Biafra. Through these letters, we can understand the writers' concerns, their visions of Biafra, and how they think about the nation.
 
+<!--
+## METHODOLOGY & SUBJECT CLASSIFICATION
+
+# Digitization & Transcription Standards
+
+The letters featured in Archiving Biafra were digitized from surviving 1967–1968 print issues of Biafran newspapers sourced from the Nigerian National Archives, Enugu. 
+
+To preserve the historical voice, cadence, and orthographic character of wartime public discourse, transcriptions follow a verbatim editorial policy:
+• Countinous Reading: Most letters features narrow multi-column layouts, so each clipping was manually reconstructed into continuous reading order to ensure accurate full-text searchability.
+• Original Orthography: Period spellings, capitalization, punctuation, and typographical quirks (such as Nite Club, inspite, or fuedalistic) are retained exactly as printed in the original newspaper columns.
+• Textual Boundaries: These letters were manually cropped from the newspapers and straighten (if needed) using Photopea. Other texts within the newspaper are excluded so that search queries return only the reader's correspondence and editorial replies.
+
+# Metadata & Spatial Indexing
+
+Each letter is cataloged at the item level using standardized archival metadata fields:
+• Chronology: Publication dates are standardized to ISO 8601 format (YYYY-MM-DD) to power the interactive timeline and chronological sorting.
+• Authorship & Attribution: Writer names, pseudonyms (e.g., A Kalabari Son), and anonymous military signatures are recorded alongside author gender indicators where explicitly stated in the byline (such as Miss or Mrs.) or determinable from context.
+• Geographic Coordinates: Towns and cities listed in letter signatures are geocoded with latitude and longitude coordinates to map the spatial reach of wartime public debate.
+
+# Subject Classification
+
+Rather than imposing pre-existing library classification schemes (such as Library of Congress Subject Headings), which often flatten the specific lived realities of the Nigerian Civil War into broad military or diplomatic categories, the 24 subject headings in Archiving Biafra were developed inductively from the letters themselves through a four-stage editorial process:
+
+1. Close Reading & Open Coding: Every transcribed letter in the corpus was read in full to identify the primary grievances, arguments, events, and daily concerns expressed by the writer.
+2. Thematic Consolidation: Initial topic notes from across all letters were grouped into recurring clusters of public debate, ensuring that every major conversation in these correspondences, whether high-level geopolitical critique or neighborhood-level civic enforcement was represented.
+3. Breaking Broad Themes into Single-Topic Tags: Broad, multi-part themes were deliberately broken apart into 25 standalone, single-concept descriptors. Keeping each term simple prevents distinct historical phenomena from being lumped together and allows researchers to filter or combine concepts precisely.
+4. Flexible Item-Level Indexing: Rather than forcing a fixed quota of tags onto every item, each letter is assigned only the standardized descriptors that accurately reflect its content (typically between one and four terms). This ensures that brief, single-issue notices are not padded with tangential tags while multi-layered letters remain fully cross-referenced.
+-->
+
 
 ## TRIBUTE TO FALLEN HEROEES OF THE NIGERIA-BIAFRA WAR  
     
