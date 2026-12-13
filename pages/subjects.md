@@ -7,7 +7,6 @@ permalink: /subjects.html
 cloud-fields: site.data.theme.subjects-fields
 ---
 
-## Browse Subjects
+# Browse Subjects
 
-Use this word cloud visualization to browse terms and subjects.
-Word size is determined by frequency and all words link to a corresponding collection search.
+Explore the core themes and wartime debates across the *Daily Flash* Letters to the Editor. Larger words indicate themes appearing more frequently in the collection.
